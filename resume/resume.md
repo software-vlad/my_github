@@ -38,3 +38,7 @@ UofT Computer Science graduate. Build AI systems, trading engines, and full-stac
 ## Music
 - Professional guitarist and composer
 - AI-generated music and guitar educational apps
+
+## Education
+- B.Sc., Computer Science — University of Toronto
+  Algorithms, mathematics, systems, machine learning foundations
