@@ -17,3 +17,8 @@ UofT Computer Science graduate. Build AI systems, trading engines, and full-stac
 - AI/ML: deep learning, classical ML, uncensored LLMs, prompt engineering
 - Systems: Numba/JIT, low-latency trading engines, backtesting
 - Web/automation: crawlers, REST APIs, Expo, Android, iOS
+
+## Trading
+- Algorithmic trading bots, copy trading, genetic-algorithm engines
+- Low-latency: Python Numba/JIT, Go, C++
+- Train/validation/OOD methodology, performance metrics, backtesting
