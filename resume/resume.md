@@ -28,3 +28,9 @@ UofT Computer Science graduate. Build AI systems, trading engines, and full-stac
 - Prompt engineering and model uncensoring
 - Train/validation/OOD splits, evaluation metrics, OOD detection
 - OpenClaw specialist: autonomous agents and workflows
+
+## Web & Automation
+- Web crawlers and scraping pipelines
+- REST API design and integration
+- Full-stack web apps, Expo mobile apps (Android/iOS)
+- YouTube and faceless video automation
