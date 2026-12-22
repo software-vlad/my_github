@@ -62,4 +62,4 @@ Nineteen is just another step.
 
 Twenty hits the round number.
 
-Commit 31 is part of the streak.
+Commit 32 is part of the streak.
