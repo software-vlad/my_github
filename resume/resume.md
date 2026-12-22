@@ -41,3 +41,7 @@ UofT Computer Science graduate. Build AI systems, trading engines, and full-stac
 
 ## Availability
 Open to contract work, full-time roles, and collaborative projects.
+
+---
+
+Built with commit discipline.
