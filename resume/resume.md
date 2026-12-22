@@ -61,3 +61,5 @@ Eighteen keeps the streak alive.
 Nineteen is just another step.
 
 Twenty hits the round number.
+
+Commit 21 is part of the streak.
