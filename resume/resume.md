@@ -38,3 +38,6 @@ UofT Computer Science graduate. Build AI systems, trading engines, and full-stac
 ## Education
 - B.Sc., Computer Science — University of Toronto
   Algorithms, mathematics, systems, machine learning foundations
+
+## Availability
+Open to contract work, full-time roles, and collaborative projects.
