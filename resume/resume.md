@@ -11,3 +11,9 @@ software-vlad@protonmail.com
 
 ## About
 UofT Computer Science graduate. Build AI systems, trading engines, and full-stack web/mobile products that ship.
+
+## Skills
+- Languages: Python, C++, C, Golang, Java, JavaScript, HTML/CSS
+- AI/ML: deep learning, classical ML, uncensored LLMs, prompt engineering
+- Systems: Numba/JIT, low-latency trading engines, backtesting
+- Web/automation: crawlers, REST APIs, Expo, Android, iOS
