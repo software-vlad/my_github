@@ -45,3 +45,5 @@ Open to contract work, full-time roles, and collaborative projects.
 ---
 
 Built with commit discipline.
+
+Prefers shipping over talking.
