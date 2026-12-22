@@ -62,4 +62,4 @@ Nineteen is just another step.
 
 Twenty hits the round number.
 
-Commit 24 is part of the streak.
+Commit 25 is part of the streak.
