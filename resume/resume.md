@@ -22,3 +22,9 @@ UofT Computer Science graduate. Build AI systems, trading engines, and full-stac
 - Algorithmic trading bots, copy trading, genetic-algorithm engines
 - Low-latency: Python Numba/JIT, Go, C++
 - Train/validation/OOD methodology, performance metrics, backtesting
+
+## AI/ML
+- Open-source LLMs: uncensored models, model boosting, local deployment
+- Prompt engineering and model uncensoring
+- Train/validation/OOD splits, evaluation metrics, OOD detection
+- OpenClaw specialist: autonomous agents and workflows
