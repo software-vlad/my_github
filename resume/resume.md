@@ -34,3 +34,7 @@ UofT Computer Science graduate. Build AI systems, trading engines, and full-stac
 - REST API design and integration
 - Full-stack web apps, Expo mobile apps (Android/iOS)
 - YouTube and faceless video automation
+
+## Music
+- Professional guitarist and composer
+- AI-generated music and guitar educational apps
