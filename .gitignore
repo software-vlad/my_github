@@ -10,3 +10,8 @@
 __pycache__/
 *.pyc
 .DS_Store
+# Secrets — never push
+credentials.json
+proton-recovery-phrase.pdf
+*.secret
+.env
