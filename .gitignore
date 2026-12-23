@@ -1,0 +1,12 @@
+# Media — never push
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mov
+*.mp3
+*.wav
+__pycache__/
+*.pyc
+.DS_Store
